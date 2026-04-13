@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demure Premium | Elevate Your Experience</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #d4af37; /* Soft Gold */
+            --bg: #faf9f6;      /* Off-White/Linen */
+            --text: #2c2c2c;
+            --accent: #e9e4d9;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 90%;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .premium-badge {
+            display: inline-block;
+            padding: 8px 20px;
+            background: var(--accent);
+            border-radius: 50px;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+
+        .tagline {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 50px;
+            font-size: 1.2rem;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            border: 1px solid #eee;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+        }
+
+        .price {
+            font-size: 2.5rem;
+            margin: 20px 0;
+            font-weight: 600;
+        }
+
+        .features-list {
+            list-style: none;
+            padding: 0;
+            margin: 30px 0;
+            text-align: left;
+        }
+
+        .features-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #f9f9f9;
+            display: flex;
+            align-items: center;
+        }
+
+        .features-list li i {
+            color: var(--primary);
+            margin-right: 15px;
+        }
+
+        .btn-premium {
+            background-color: var(--text);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: 2px solid var(--text);
+        }
+
+        .btn-premium:hover {
+            background-color: transparent;
+            color: var(--text);
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 40px;
+            font-size: 0.9rem;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <span class="premium-badge">Exclusive Access</span>
+    <h1>Very Mindful. Very Demure.</h1>
+    <p class="tagline">The premium experience you deserve, without being too much.</p>
+
+    <div class="pricing-grid">
+        <div class="card">
+            <h3>The Classic Tier</h3>
+            <div class="price">$9.99<span style="font-size: 1rem; color: #999;">/mo</span></div>
+            <ul class="features-list">
+                <li><i class="fas fa-check-circle"></i> Ad-free browsing experience</li>
+                <li><i class="fas fa-check-circle"></i> Custom mindful themes</li>
+                <li><i class="fas fa-check-circle"></i> Early access to community features</li>
+                <li><i class="fas fa-check-circle"></i> Premium support (very respectful)</li>
+            </ul>
+            <a href="#" class="btn-premium">Go Premium</a>
+        </div>
+
+        <div class="card" style="border-color: var(--primary);">
+            <h3>The Demure Elite</h3>
+            <div class="price">$19.99<span style="font-size: 1rem; color: #999;">/mo</span></div>
+            <ul class="features-list">
+                <li><i class="fas fa-star"></i> Everything in Classic</li>
+                <li><i class="fas fa-star"></i> Exclusive "Demure" profile badge</li>
+                <li><i class="fas fa-star"></i> Private VIP community lounge</li>
+                <li><i class="fas fa-star"></i> Personal curation services</li>
+            </ul>
+            <a href="#" class="btn-premium" style="background-color: var(--primary); border-color: var(--primary);">Get Elite</a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 Demure Community. All rights reserved. Keep it cutesy.
+</footer>
+
+</body>
+</html>
